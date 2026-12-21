@@ -1,0 +1,5 @@
+# uploads/.htaccess — files in this folder can be downloaded but never run as PHP (Chapter 7)
+php_flag engine off
+<FilesMatch "\.(php|phtml|php\d)$">
+    Require all denied
+</FilesMatch>
